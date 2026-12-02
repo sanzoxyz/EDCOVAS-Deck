@@ -1,6 +1,20 @@
 # EDCOVAS DECK
 
-**EDCOVAS DECK** is a standalone Windows desktop companion app for *Elite Dangerous*, built with **Godot 4** and **WebView2** (`godot_wry`). It combines a Commander bucketlist & engineering planner with automatic real-time *Elite Dangerous* Player Journal synchronization, live galaxy system search, and Inara integration.
+**EDCOVAS DECK** is a standalone Windows desktop companion app for *Elite Dangerous*, built with **Godot 4** and **WebView2** (`godot_wry`). It combines a clean, minimal Commander bucketlist & engineering planner with automatic real-time *Elite Dangerous* Player Journal synchronization, live galaxy system search, and Inara integration.
+
+---
+
+## Why EDCOVAS Deck?
+
+Community tools like **Inara**, **EDOMH**, and **SRV Survey** are incredible deep encyclopedias and telemetry suites—and you can still use them right alongside EDCOVAS Deck whenever you need detailed recipe trees, trade routes, or planetary overlays.
+
+However, for new and returning Commanders especially, having massive databases thrown at you all at once can feel overwhelming. **EDCOVAS Deck** is designed to stay clean, minimal, and focused on your immediate flight plan:
+
+> **Open Elite, check your bucketlist, prioritize what you want to focus on for today's session, and go.**
+
+- **One Unified Session Board:** Keep your ship engineering goals, module shopping list, material targets, permit/rank gigs, and exploration waypoints in a single drag-and-drop checklist instead of juggling half a dozen browser tabs and sticky notes.
+- **Zero-Effort Live Sync:** Automatically discovers your fleet, engineering progress, and material pickups straight from your local Player Journal logs without manual data entry.
+- **Built to Complement Heavy Tools:** Use EDCOVAS Deck on your second monitor to decide *what to do tonight*, and dip into Inara, EDOMH, or SRV Survey whenever you need deep lookup data.
 
 ---
 
