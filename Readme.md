@@ -68,4 +68,4 @@ However, for new and returning Commanders especially, having massive databases t
 
 ---
 
-*v0.1 | © Created by [CMDR Sanzo_Xyl](https://inara.cz/elite/cmdr/361603/)*
+*© Created by [CMDR Sanzo_Xyl](https://inara.cz/elite/cmdr/361603/)*
