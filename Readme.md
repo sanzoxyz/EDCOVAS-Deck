@@ -66,7 +66,7 @@ However, for new and returning Commanders especially, having massive databases t
 ---
 
 ## Running the App
-1. Download the latest release installer (`.msi` / `-setup.exe`) or standalone `edcovas-deck.exe`.
+1. Download the latest release installer.
 2. Launch **EDCOVAS DECK**. *(Your Elite Dangerous Player Journals will be detected automatically if installed in the default Saved Games folder.)*
 
 ---
